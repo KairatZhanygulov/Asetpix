@@ -6,9 +6,9 @@ let lang = 'ru',
   plan = 0;
 const rates = SITE_CONFIG.rates;
 const labels = {
-  ru: ['База', 'Стандарт', 'Премиум'],
-  kk: ['Базалық', 'Стандарт', 'Премиум'],
-  en: ['Basic', 'Standard', 'Premium'],
+  ru: ['Базовый', 'Стандарт', 'Премиум', 'VIP'],
+  kk: ['Базалық', 'Стандарт', 'Премиум', 'VIP'],
+  en: ['Basic', 'Standard', 'Premium', 'VIP'],
 };
 function message(format) {
   const names = {

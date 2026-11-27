@@ -721,7 +721,7 @@ h3 {
 }
 .plans {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 9px;
 }
 .plans button {
@@ -1537,5 +1537,21 @@ footer .copyright {
   .hero h1 {
     font-size: 46px;
     letter-spacing: -2.3px;
+  }
+}
+
+/* Video package summaries remain readable in the two-column calculator. */
+.plans .plan-description {
+  font-size: 12px;
+  line-height: 1.6;
+  font-weight: 400;
+  text-align: left;
+}
+.plans button {
+  min-width: 0;
+}
+@media (max-width: 580px) {
+  .plans .plan-description {
+    font-size: 11px;
   }
 }
