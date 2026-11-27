@@ -64,13 +64,6 @@ const translations = {
     plan1: 'Стандарт',
     plan2: 'Премиум',
     plan3: 'VIP',
-    planDesc0: 'Кейіпкерлердің ұқсастығы ≈70%, хикая, сценарий және музыка.',
-    planDesc1:
-      'Базалық пакетке қоса: дыбыстау және нақты мекенжайлар бойынша 2GIS арқылы кездесу орнының картасы.',
-    planDesc2:
-      'Ең жоғары детализация, нейрожелі артефактілерінсіз, Pixar деңгейіндегі кинематографиялық реализм. Жеке ән — сыйлыққа.',
-    planDesc3:
-      'Премиум пакетінің бәрі, дыбыстау және 2GIS картасы. Жеке ән сыйлыққа, жедел орындау қосымша төлемсіз, кезектегі басымдық және жеке менеджер.',
     duration: 'Ұзақтығы',
     min1: '1 минут',
     min5: '5 минут',
@@ -156,13 +149,6 @@ const translations = {
     plan1: 'Standard',
     plan2: 'Premium',
     plan3: 'VIP',
-    planDesc0: '≈70% character likeness, story, script and music.',
-    planDesc1:
-      'Everything in Basic, plus voice-over and a 2GIS map of your meeting location using real addresses.',
-    planDesc2:
-      'Maximum detail, no AI artifacts and Pixar-level cinematic realism. A personal song included as a gift.',
-    planDesc3:
-      'Everything in Premium, voice-over and a 2GIS map. A personal song as a gift, rush delivery at no extra charge, queue priority and a dedicated manager.',
     duration: 'Duration',
     min1: '1 minute',
     min5: '5 minutes',

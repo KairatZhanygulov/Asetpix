@@ -721,7 +721,7 @@ h3 {
 }
 .plans {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 9px;
 }
 .plans button {
@@ -1540,18 +1540,12 @@ footer .copyright {
   }
 }
 
-/* Video package summaries remain readable in the two-column calculator. */
-.plans .plan-description {
-  font-size: 12px;
-  line-height: 1.6;
-  font-weight: 400;
-  text-align: left;
-}
+/* Keep four compact packages readable on narrow screens. */
 .plans button {
   min-width: 0;
 }
 @media (max-width: 580px) {
-  .plans .plan-description {
-    font-size: 11px;
+  .plans {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
